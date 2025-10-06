@@ -1,0 +1,235 @@
+[
+  {
+    "id": "qb_create_navigation_25",
+    "text": "Navigate to Question Bank → Create Question.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "create_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:25:00Z",
+      "chunk_index": 25,
+      "related_definitions": ["def_course_type_qb", "def_master_course_name_qb", "def_topic_index_qb"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_create_procedure_26",
+    "text": "Steps to create a question: 1. Select Course Type. 2. Select Master Course Name. 3. Choose Subject and Topic Index ID. 4. Select Question Category and Sub Category. 5. Enter Question and Answer. 6. Assign Difficulty Value. 7. Save.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "create_question",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:25:00Z",
+      "chunk_index": 26,
+      "related_definitions": ["def_category_qb", "def_sub_category_qb", "def_dv_qb", "def_id_qb", "def_question_qb", "def_answer_qb"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_upload_navigation_27",
+    "text": "Navigate to Question Bank → Upload Questions.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "upload_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:30:00Z",
+      "chunk_index": 27,
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_upload_procedure_28",
+    "text": "Steps to upload questions: 1. Download the template. 2. Fill in required fields (Course Type, Master Course Name, Subject, Topic Index ID, Question, Answer, Difficulty Value). 3. Re-upload the file. 4. Verify uploaded records. 5. Save.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "upload_question",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:30:00Z",
+      "chunk_index": 28,
+      "related_definitions": ["def_course_type_qb", "def_master_course_name_qb", "def_subject_qb", "def_topic_index_qb", "def_question_qb", "def_answer_qb", "def_dv_qb"],
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_manage_navigation_29",
+    "text": "Navigate to Question Bank → Manage Questions.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "manage_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:35:00Z",
+      "chunk_index": 29,
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_manage_procedure_30",
+    "text": "Steps to manage questions: 1. Search by Course, Subject, or Status. 2. Edit details such as Question, Answer, Category, Difficulty Value. 3. Update or deactivate as needed. 4. Save changes.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "manage_question",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:35:00Z",
+      "chunk_index": 30,
+      "related_definitions": ["def_status_qb", "def_question_qb", "def_answer_qb", "def_category_qb", "def_dv_qb"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_bulkdelete_navigation_31",
+    "text": "Navigate to Question Bank → Bulk Delete.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "bulk_delete",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:40:00Z",
+      "chunk_index": 31,
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_bulkdelete_procedure_32",
+    "text": "Steps to bulk delete: 1. Search by filters (Course Type, Master Course Name, Subject, Status). 2. Select multiple questions. 3. Confirm deletion. 4. Save.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "bulk_delete",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:40:00Z",
+      "chunk_index": 32,
+      "related_definitions": ["def_course_type_qb", "def_master_course_name_qb", "def_subject_qb", "def_status_qb"],
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_preview_navigation_33",
+    "text": "Navigate to Question Bank → Preview Question.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "preview_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:45:00Z",
+      "chunk_index": 33,
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_preview_procedure_34",
+    "text": "Steps to preview a question: 1. Search and select a question. 2. Open preview mode. 3. Verify Question, Answer, Options, and Difficulty Value. 4. Close preview.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "preview_question",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:45:00Z",
+      "chunk_index": 34,
+      "related_definitions": ["def_question_qb", "def_answer_qb", "def_option_qb", "def_sub_option_qb", "def_dv_qb"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_export_navigation_35",
+    "text": "Navigate to Question Bank → Export Questions.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "export_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:50:00Z",
+      "chunk_index": 35,
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_export_procedure_36",
+    "text": "Steps to export questions: 1. Select filters (Course Type, Master Course Name, Subject, Status). 2. Choose export format (Excel/PDF). 3. Generate export. 4. Download the file.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "export_question",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:50:00Z",
+      "chunk_index": 36,
+      "related_definitions": ["def_course_type_qb", "def_master_course_name_qb", "def_subject_qb", "def_status_qb"],
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_report_navigation_37",
+    "text": "Navigate to Question Bank → Reports.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "reports",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:55:00Z",
+      "chunk_index": 37,
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_report_procedure_38",
+    "text": "Steps to generate reports: 1. Select filters (Course, Subject, Difficulty, Status). 2. Generate report. 3. View online or export as Excel/PDF.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "reports",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:55:00Z",
+      "chunk_index": 38,
+      "related_definitions": ["def_course_type_qb", "def_subject_qb", "def_dv_qb", "def_status_qb"],
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_tagging_navigation_39",
+    "text": "Navigate to Question Bank → Tagging.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "tagging",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T01:00:00Z",
+      "chunk_index": 39,
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_tagging_procedure_40",
+    "text": "Steps to tag questions: 1. Select a question. 2. Assign one or more tags (e.g., Easy, Important, Formula-based). 3. Save tags. 4. Use tags in search or export.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "tagging",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T01:00:00Z",
+      "chunk_index": 40,
+      "related_definitions": ["def_dv_qb", "def_category_qb"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  }
+]

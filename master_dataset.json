@@ -1,0 +1,704 @@
+[
+{
+"id": "qb_create_navigation_0",
+"text": "Navigate to Question Bank → Create/View Question.",
+"type": "navigation",
+"metadata": {
+"module": "question_bank",
+"feature": "create_view_question",
+"action": "navigate",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 0,
+"aliases": ["open question bank", "go to create question"],
+"allowed_roles": ["ADMIN", "CO", "UEB"],
+"related_definitions": []
+}
+},
+{
+"id": "qb_create_procedure_1",
+"text": "Fill filters: Course Type, Master Course Name, Status, Phase/Term, Subject, Topic Index ID.",
+"type": "procedure",
+"metadata": {
+"module": "question_bank",
+"feature": "create_view_question",
+"action": "steps",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 1,
+"aliases": ["apply filters", "set filters"],
+"allowed_roles": ["ADMIN", "CO", "UEB"],
+"related_definitions": ["def_course_type_qb", "def_master_course_name_qb", "def_status_qb", "def_phase_term_qb", "def_subject_qb", "def_topic_index_qb"]
+}
+},
+{
+"id": "qb_create_procedure_2",
+"text": "Add Question → Fill details: Option, Sub Option, Category, Sub Category, DV, ID, Question, Answer.",
+"type": "procedure",
+"metadata": {
+"module": "question_bank",
+"feature": "add_question",
+"action": "steps",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 2,
+"aliases": ["add question", "new question", "create question"],
+"allowed_roles": ["ADMIN", "CO", "UEB"],
+"related_definitions": ["def_option_qb", "def_sub_option_qb", "def_category_qb", "def_sub_category_qb", "def_dv_qb", "def_id_qb", "def_question_qb", "def_answer_qb"]
+}
+},
+{
+"id": "qb_upload_navigation_0",
+"text": "Bulk Upload → Fill Course Type and Master Course Name, then upload Excel file.",
+"type": "navigation",
+"metadata": {
+"module": "question_bank",
+"feature": "bulk_upload",
+"action": "upload",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 3,
+"aliases": ["upload questions", "bulk add"],
+"allowed_roles": ["ADMIN", "CO", "UEB"],
+"related_definitions": ["def_course_type_qb", "def_master_course_name_qb"]
+}
+},
+{
+"id": "qb_deactivate_procedure_0",
+"text": "Deactivate Question → Select ID, then click Deactivate.",
+"type": "procedure",
+"metadata": {
+"module": "question_bank",
+"feature": "deactivate_question",
+"action": "deactivate",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 4,
+"aliases": ["disable question", "remove question"],
+"allowed_roles": ["ADMIN", "CO"],
+"related_definitions": ["def_id_qb"]
+}
+},
+{
+"id": "def_course_type_qb",
+"text": "Course Type: Classification of the course (e.g., B.Tech, M.Tech, Diploma) used to filter relevant master courses in Question Bank.",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 11,
+"aliases": ["course category", "type of course"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": []
+}
+},
+{
+"id": "def_master_course_name_qb",
+"text": "Master Course Name: Official name of the course linked to Course Type. Used to identify which subject bank to use.",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 12,
+"aliases": ["main course name", "master subject name"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": ["def_course_type_qb"]
+}
+},
+{
+"id": "def_status_qb",
+"text": "Status: Indicates whether a question is Active or Inactive in the Question Bank.",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 14,
+"aliases": ["question status", "active inactive"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": []
+}
+},
+{
+"id": "def_phase_term_qb",
+"text": "Phase/Term: Academic term or phase in which the question is relevant (e.g., Semester 1, Term 2).",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 15,
+"aliases": ["term", "academic phase"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": []
+}
+},
+{
+"id": "def_subject_qb",
+"text": "Subject: The academic subject under which the question falls (e.g., Mathematics, Physics).",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 16,
+"aliases": ["course subject", "discipline"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": ["def_master_course_name_qb"]
+}
+},
+{
+"id": "def_topic_index_qb",
+"text": "Topic Index ID: Unique identifier for a topic within a subject. Helps locate and manage questions in the Question Bank.",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 17,
+"aliases": ["topic code", "topic identifier"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": ["def_subject_qb"]
+}
+},
+{
+"id": "def_option_qb",
+"text": "Option: Primary choice category for the question, often representing answer options or classifications.",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 18,
+"aliases": ["main option", "choice option"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": []
+}
+},
+{
+"id": "def_sub_option_qb",
+"text": "Sub Option: Secondary or refined choice under the main Option, providing more detailed categorization.",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 19,
+"aliases": ["secondary option", "sub choice"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": ["def_option_qb"]
+}
+},
+{
+"id": "def_category_qb",
+"text": "Category: Broad classification of the question, such as Objective, Subjective, Practical.",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 20,
+"aliases": ["question type", "classification"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": []
+}
+},
+{
+"id": "def_sub_category_qb",
+"text": "Sub Category: Detailed classification under Category (e.g., MCQ, True/False, Short Answer).",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 21,
+"aliases": ["subcategory", "question subtype"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": ["def_category_qb"]
+}
+},
+{
+"id": "def_dv_qb",
+"text": "DV (Difficulty Value): Numeric or labeled indicator of question difficulty (e.g., Easy, Medium, Hard).",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 22,
+"aliases": ["difficulty level", "question hardness"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": []
+}
+},
+{
+"id": "def_id_qb",
+"text": "ID: Unique identifier assigned to each question in the Question Bank.",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 23,
+"aliases": ["question id", "unique identifier"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": []
+}
+},
+{
+"id": "def_question_qb",
+"text": "Question: The actual text of the question stored in the Question Bank.",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 24,
+"aliases": ["ques text", "exam question"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": []
+}
+},
+{
+"id": "def_answer_qb",
+"text": "Answer: The correct response(s) to a question in the Question Bank.",
+"type": "definition",
+"metadata": {
+"module": "question_bank",
+"feature": "definition",
+"action": "definition",
+"version": "1.0",
+"last_updated": "2025-09-30T00:00:00Z",
+"chunk_index": 25,
+"aliases": ["correct answer", "solution"],
+"allowed_roles": ["OIC-UEB", "CO", "UEB"],
+"related_definitions": ["def_question_qb"]
+}
+},
+{
+    "id": "qp_create_0",
+    "text": "Question Paper Set → Create Question Paper Set ",
+    "type": "Navigation",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "create",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 25,
+      "aliases": ["qp set", "question paper", "exam paper", "qp set details", "question paper details"],
+      "allowed_roles": ["UEB"]
+    }
+  },
+  {
+    "id": "qp_create_1",
+    "text": "1. Go to Question paper set. 2. Click on Create Question Paper Set. 3. Fill details: Course Type, Master Course Name, Course ID, Blueprint ID, QP Set (1 to 5 sets allowed), QP Title, Exam Type, DOE, Duration, Instructions. 4. Click Save. Popup confirmation: 'Question Paper ID has been saved'.",
+    "type": "Procedure",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "create",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 26,
+      "aliases": ["qp set", "question paper", "exam paper","qp set details", "question paper details"],
+      "allowed_roles": ["UEB"]
+    }
+  },
+  {
+    "id": "def_course_type_qp",
+    "text": "Course Type: The classification of the course (e.g., B.Tech, M.Tech, Diploma). Selecting this helps filter relevant master courses when creating a Question Paper Set.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 27,
+      "aliases": ["course category", "type of course"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_master_course_name_qp",
+    "text": "Master Course Name: The official name of the course linked to its Course Type. Used to identify which subject bank to use when creating a Question Paper Set.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 28,
+      "aliases": ["main course name", "master subject name"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_course_id_qp",
+    "text": "Course ID: A unique identifier for a course generated when the course is created. It ensures that the Question Paper Set is tied to the correct course.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 29,
+      "aliases": ["course identifier", "course code"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_blueprint_id_qp",
+    "text": "Blueprint ID: A unique identifier linked to a Blueprint. It connects Question Paper Sets to the blueprint they were derived from. You can find Blueprint IDs in the 'View Blueprint' screen.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "blueprint",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 30,
+      "aliases": ["bp id", "blueprint code"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_qp_set_qp",
+    "text": "QP Set: Short for Question Paper Set. It represents a collection of questions grouped under one paper instance.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 31,
+      "aliases": ["qp set", "question paper", "exam paper"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_exam_type_qp",
+    "text": "Exam Type: Specifies the kind of exam (e.g., Midterm, Endterm, Practical, Viva). This helps categorize and manage Question Paper Sets.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 32,
+      "aliases": ["type of exam", "exam category"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_doe_qp",
+    "text": "DOE: Stands for Date of Exam. It indicates when the Question Paper Set will be used for assessment.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 33,
+      "aliases": ["exam date", "date of exam"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_duration_qp",
+    "text": "Duration: The total time allotted for the exam in minutes or hours. Entered while creating the Question Paper Set.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 34,
+      "aliases": ["exam duration", "total time"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "def_instructions_qp",
+    "text": "Instructions: The general guidelines shown to students at the start of the exam. Entered while creating the Question Paper Set.",
+    "type": "definition",
+    "metadata": {
+      "module": "Question_Paper_Set",
+      "feature": "question_paper_set",
+      "action": "definition",
+      "version": "1.0",
+      "last_updated": "2025-09-24T10:15:00Z",
+      "chunk_index": 35,
+      "aliases": ["guidelines", "exam instructions"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_create_navigation_25",
+    "text": "Navigate to Question Bank → Create Question.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "create_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:25:00Z",
+      "chunk_index": 25,
+      "related_definitions": ["def_course_type_qb", "def_master_course_name_qb", "def_topic_index_qb"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_create_procedure_26",
+    "text": "Steps to create a question: 1. Select Course Type. 2. Select Master Course Name. 3. Choose Subject and Topic Index ID. 4. Select Question Category and Sub Category. 5. Enter Question and Answer. 6. Assign Difficulty Value. 7. Save.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "create_question",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:25:00Z",
+      "chunk_index": 26,
+      "related_definitions": ["def_category_qb", "def_sub_category_qb", "def_dv_qb", "def_id_qb", "def_question_qb", "def_answer_qb"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_upload_navigation_27",
+    "text": "Navigate to Question Bank → Upload Questions.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "upload_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:30:00Z",
+      "chunk_index": 27,
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_upload_procedure_28",
+    "text": "Steps to upload questions: 1. Download the template. 2. Fill in required fields (Course Type, Master Course Name, Subject, Topic Index ID, Question, Answer, Difficulty Value). 3. Re-upload the file. 4. Verify uploaded records. 5. Save.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "upload_question",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:30:00Z",
+      "chunk_index": 28,
+      "related_definitions": ["def_course_type_qb", "def_master_course_name_qb", "def_subject_qb", "def_topic_index_qb", "def_question_qb", "def_answer_qb", "def_dv_qb"],
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_manage_navigation_29",
+    "text": "Navigate to Question Bank → Manage Questions.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "manage_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:35:00Z",
+      "chunk_index": 29,
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_manage_procedure_30",
+    "text": "Steps to manage questions: 1. Search by Course, Subject, or Status. 2. Edit details such as Question, Answer, Category, Difficulty Value. 3. Update or deactivate as needed. 4. Save changes.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "manage_question",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:35:00Z",
+      "chunk_index": 30,
+      "related_definitions": ["def_status_qb", "def_question_qb", "def_answer_qb", "def_category_qb", "def_dv_qb"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_bulkdelete_navigation_31",
+    "text": "Navigate to Question Bank → Bulk Delete.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "bulk_delete",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:40:00Z",
+      "chunk_index": 31,
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_bulkdelete_procedure_32",
+    "text": "Steps to bulk delete: 1. Search by filters (Course Type, Master Course Name, Subject, Status). 2. Select multiple questions. 3. Confirm deletion. 4. Save.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "bulk_delete",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:40:00Z",
+      "chunk_index": 32,
+      "related_definitions": ["def_course_type_qb", "def_master_course_name_qb", "def_subject_qb", "def_status_qb"],
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_preview_navigation_33",
+    "text": "Navigate to Question Bank → Preview Question.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "preview_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:45:00Z",
+      "chunk_index": 33,
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_preview_procedure_34",
+    "text": "Steps to preview a question: 1. Search and select a question. 2. Open preview mode. 3. Verify Question, Answer, Options, and Difficulty Value. 4. Close preview.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "preview_question",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:45:00Z",
+      "chunk_index": 34,
+      "related_definitions": ["def_question_qb", "def_answer_qb", "def_option_qb", "def_sub_option_qb", "def_dv_qb"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_export_navigation_35",
+    "text": "Navigate to Question Bank → Export Questions.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "export_question",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:50:00Z",
+      "chunk_index": 35,
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_export_procedure_36",
+    "text": "Steps to export questions: 1. Select filters (Course Type, Master Course Name, Subject, Status). 2. Choose export format (Excel/PDF). 3. Generate export. 4. Download the file.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "export_question",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:50:00Z",
+      "chunk_index": 36,
+      "related_definitions": ["def_course_type_qb", "def_master_course_name_qb", "def_subject_qb", "def_status_qb"],
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_report_navigation_37",
+    "text": "Navigate to Question Bank → Reports.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "reports",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:55:00Z",
+      "chunk_index": 37,
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_report_procedure_38",
+    "text": "Steps to generate reports: 1. Select filters (Course, Subject, Difficulty, Status). 2. Generate report. 3. View online or export as Excel/PDF.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "reports",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T00:55:00Z",
+      "chunk_index": 38,
+      "related_definitions": ["def_course_type_qb", "def_subject_qb", "def_dv_qb", "def_status_qb"],
+      "allowed_roles": ["OIC-UEB", "CO"]
+    }
+  },
+  {
+    "id": "qb_tagging_navigation_39",
+    "text": "Navigate to Question Bank → Tagging.",
+    "type": "navigation",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "tagging",
+      "action": "navigate",
+      "version": "1.0",
+      "last_updated": "2025-09-30T01:00:00Z",
+      "chunk_index": 39,
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  },
+  {
+    "id": "qb_tagging_procedure_40",
+    "text": "Steps to tag questions: 1. Select a question. 2. Assign one or more tags (e.g., Easy, Important, Formula-based). 3. Save tags. 4. Use tags in search or export.",
+    "type": "procedure",
+    "metadata": {
+      "module": "Question_Bank",
+      "feature": "tagging",
+      "action": "steps",
+      "version": "1.0",
+      "last_updated": "2025-09-30T01:00:00Z",
+      "chunk_index": 40,
+      "related_definitions": ["def_dv_qb", "def_category_qb"],
+      "allowed_roles": ["OIC-UEB", "CO", "UEB"]
+    }
+  }
+]
